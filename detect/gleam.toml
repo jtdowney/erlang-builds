@@ -10,7 +10,7 @@ tom = ">= 2.1.0 and < 3.0.0"
 
 [dev_dependencies]
 birdie = ">= 2.0.1 and < 3.0.0"
-unitest = ">= 1.6.1 and < 2.0.0"
+unitest = ">= 2.0.0 and < 3.0.0"
 
 [tools.detect.targets]
 otp_lines = ["28", "29"]
