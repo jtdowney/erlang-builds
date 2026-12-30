@@ -31,7 +31,7 @@ jobs:
       - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
         with:
           otp-version: "29"
-          gleam-version: "1.19"
+          gleam-version: "1.20"
       - name: Collect OTP tags and existing assets
         env:
           GH_TOKEN: ${{ github.token }}
@@ -91,7 +91,7 @@ jobs:
       - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
         with:
           otp-version: "29"
-          gleam-version: "1.19"
+          gleam-version: "1.20"
       - name: Install reprepro
         run: sudo apt-get update && sudo apt-get install -y reprepro
       - name: Build APT repo
